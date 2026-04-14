@@ -130,9 +130,9 @@ const AdminLayout = () => {
             case '/members':  return { title: 'Manajemen Member',     subtitle: 'Registrasi member baru dan kelola data keychain NFC' };
             case '/tenants':  return { title: 'Data Tenant UMKM',     subtitle: 'Integrasi data tenant, promo diskon, dan persetujuan pendaftaran' };
             case '/reports':  return { title: 'Laporan Kunjungan',    subtitle: 'Rekapitulasi data pengunjung selama event' };
-            case '/events':   return { title: 'Kelola Event',         subtitle: 'Buat, aktifkan, dan nonaktifkan event Pekan Banyumasan' };
+            case '/events':   return { title: 'Kelola Event',         subtitle: 'Buat, aktifkan, dan nonaktifkan event Peken Banyumasan' };
             case '/settings': return { title: 'Pengaturan Akun',      subtitle: 'Kelola nama tampilan dan password akun Anda' };
-            default:          return { title: 'Sistem Admin',         subtitle: 'Pekan Banyumasan' };
+            default:          return { title: 'Sistem Admin',         subtitle: 'Peken Banyumasan' };
         }
     };
 
@@ -170,7 +170,7 @@ const AdminLayout = () => {
                 {/* Logo */}
                 <div className="p-6 border-b border-gray-200 flex items-center justify-between md:justify-start gap-3">
                     <div className="flex items-center gap-3">
-                        <img src={logoImg} alt="Logo Pekan Banyumasan" className="w-10 h-10 rounded-lg object-cover" />
+                        <img src={logoImg} alt="Logo Peken Banyumasan" className="w-10 h-10 rounded-lg object-cover" />
                         <div>
                             <h2 className="text-lg font-bold text-gray-800 leading-tight">Pekan</h2>
                             <p className="text-xs text-gray-500 font-medium">Banyumasan</p>

@@ -133,7 +133,7 @@ export default function Register() {
         {/* Brand */}
         <a href={import.meta.env.VITE_UMKM_URL || 'http://localhost:5174'} className="reg-brand">
           <div className="reg-brand-mark">🎨</div>
-          <div><div className="reg-brand-name">Pekan Banyumasan</div><div className="reg-brand-sub">Daftar sebagai Pekerja Kreatif</div></div>
+          <div><div className="reg-brand-name">Peken Banyumasan</div><div className="reg-brand-sub">Daftar sebagai Kreator</div></div>
         </a>
 
         {/* Stepper */}
@@ -155,7 +155,7 @@ export default function Register() {
           {step === 1 && (
             <>
               <div className="reg-card-title">Data Akun</div>
-              <div className="reg-card-sub">Isi informasi dasar untuk membuat akun Pekerja Kreatif</div>
+              <div className="reg-card-sub">Isi informasi dasar untuk membuat akun Kreator</div>
 
               <div className="reg-field">
                 <label className="reg-label">Nama Lengkap *</label>

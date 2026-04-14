@@ -75,8 +75,8 @@ export default function Layout() {
                 style={{background:'#2f6f4e'}}>{initial}</div>
           }
           <div className="min-w-0 flex-1">
-            <p className="text-gray-800 text-xs font-semibold truncate leading-tight">{user.nama||'Pekerja Kreatif'}</p>
-            <p className="text-gray-400 text-[9px] truncate mt-0.5">{(user.subsektor||[]).slice(0,2).join(', ')||'Pekerja Kreatif'}</p>
+            <p className="text-gray-800 text-xs font-semibold truncate leading-tight">{user.nama||'Kreator'}</p>
+            <p className="text-gray-400 text-[9px] truncate mt-0.5">{(user.subsektor||[]).slice(0,2).join(', ')||'Kreator'}</p>
           </div>
           <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{background:'#22c55e'}}/>
         </Link>

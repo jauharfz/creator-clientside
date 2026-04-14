@@ -63,7 +63,7 @@ export const dummyEvents = [
     status:'upcoming',
     terdaftar:true, peran:'panitia', assigned_by:'admin',
     deskripsi:'Pelatihan intensif 2 hari teknik batik tulis dan tenun lurik.',
-    konten_lengkap:'Workshop ini dirancang untuk pekerja kreatif yang ingin memperdalam teknik batik tulis dan tenun.',
+    konten_lengkap:'Workshop ini dirancang untuk kreator yang ingin memperdalam teknik batik tulis dan tenun.',
     kapasitas:30, peserta_count:18,
     subsektor:['Kriya','Fashion'],
     banner_url: null,

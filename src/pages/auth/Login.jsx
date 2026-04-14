@@ -135,17 +135,17 @@ export default function Login() {
         <div className="ml-blob ml-blob-2"/>
         <div className="ml-blob ml-blob-3"/>
         <div style={{position:'relative',zIndex:1}}>
-          <div className="ml-badge"><span/>Platform Pekerja Kreatif</div>
+          <div className="ml-badge"><span/>Platform Kreator</div>
           <h1 className="ml-heading">
             Tampilkan karya<br/>dan bergabung <em>bersama</em>
           </h1>
           <p className="ml-sub">
-            Kelola portofolio, ikut event budaya, dan terhubung dengan sesama pekerja kreatif Banyumas Raya.
+            Kelola portofolio, ikut event budaya, dan terhubung dengan sesama kreator Banyumas Raya.
           </p>
           <div className="ml-stats">
             <div className="ml-stat">
               <div className="ml-stat-n">127+</div>
-              <div className="ml-stat-l">Pekerja Kreatif</div>
+              <div className="ml-stat-l">Kreator</div>
             </div>
             <div className="ml-stat">
               <div className="ml-stat-n">12</div>
@@ -164,7 +164,7 @@ export default function Login() {
         <div className="ml-card">
           <div className="ml-logo">🎨</div>
           <h2 className="ml-title">Selamat datang!</h2>
-          <p className="ml-sub2">Masuk ke dashboard pekerja kreatif</p>
+          <p className="ml-sub2">Masuk ke dashboard kreator</p>
 
           {error && <div className="ml-err">⚠ {error}</div>}
 

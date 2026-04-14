@@ -164,7 +164,7 @@ export default function Dashboard() {
             }
             <div className="flex-1 min-w-0">
               <p className="text-white/60 text-xs mb-0.5">Selamat datang 👋</p>
-              <h1 className="text-white font-display font-bold text-lg leading-tight truncate">{user.nama||'Pekerja Kreatif'}</h1>
+              <h1 className="text-white font-display font-bold text-lg leading-tight truncate">{user.nama||'Kreator'}</h1>
               <p className="text-white/50 text-xs flex items-center gap-1 mt-0.5"><MapPin size={10}/>{user.kota||'—'}</p>
             </div>
             <Link to="/dashboard/profil" className="shrink-0 px-3 py-1.5 bg-white/15 hover:bg-white/25 text-white text-xs font-semibold rounded-xl transition border border-white/10">
